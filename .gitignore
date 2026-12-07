@@ -1,0 +1,9 @@
+# Binários e arquivos de compilação
+bin/
+huffman
+*.o
+
+# Arquivos de teste e saída
+*.huff
+teste.txt
+decomp.txt
